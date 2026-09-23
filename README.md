@@ -1,5 +1,5 @@
 # CustomMoreLore Wiki
 
-Tài liệu cấu hình và vận hành CustomMoreLore cho Paper + MMOItems.
+English configuration and operations guide for CustomMoreLore on Paper + MMOItems.
 
-Trang đọc: https://salyys1.github.io/CustomMoreLore-Wiki/
+Read the published wiki: https://salyys1.github.io/CustomMoreLore-Wiki/
