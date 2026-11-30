@@ -1,5 +1,7 @@
 # CustomMoreLore
 
+[Online wiki](https://salyys1.github.io/CustomMoreLore/) | [Wiki source](docs/index.html)
+
 CustomMoreLore is a Paper addon for MMOItems that composes MMOItems lore fragments into layouts controlled by an external `formats.yml`. It supports putting multiple scalar stats on one line, hiding empty rows, conditionally showing sections, and keeping MMOItems as the source of stat values and item identity.
 
 The plugin targets Paper 1.20.x and 1.21.x through the common Bukkit/Paper API surface. MMOItems remains the source of item identity and stat data; MythicLib and PlaceholderAPI are optional integrations.
